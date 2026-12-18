@@ -37,7 +37,7 @@ In Pakistan, finding a good *mistri* still runs on word of mouth.
 - Most apps expect people to read English, which shuts out many customers and workers.
 - There is no easy way to know who is good, and good workers can't prove their skill beyond their own street.
 
-## 💡 Our solution
+## 💡 The solution
 
 You **speak your problem** in Urdu, Roman Urdu or English. The AI understands it, nearby workers send **their own prices**, and you choose.
 
@@ -122,14 +122,12 @@ You **speak your problem** in Urdu, Roman Urdu or English. The AI understands it
 - **Technicians:** first 10 jobs free, then 5% on completed jobs, and only 3% in villages
 - **Pro plan:** Rs 999 per month, 0% fee and a Pro badge
 
-We earn only when a technician earns.
+DWAS earns only when a technician earns.
 
 ---
 
-## 👥 Team
+## 👤 Built by
 
-- **Jamshaid Khan Niazi**, team lead: [@jamshaidkhanniazi5965-ship-it](https://github.com/jamshaidkhanniazi5965-ship-it)
-- **Ali Husnain**
-- **Wasif Ali Khan**
+**Jamshaid Khan Niazi**: design, Android app, AI server and website. [@jamshaidkhanniazi5965-ship-it](https://github.com/jamshaidkhanniazi5965-ship-it)
 
 <sub>Built for the Capital Youth Expo 2026 Hackathon, Track 5: Urdu & Regional Tech. The source code is kept private; this repository shows the project.</sub>
